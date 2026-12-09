@@ -23,6 +23,14 @@ class Ruby::CSharpScriptTest < Minitest::Test
     assert_equal 6, @script.run("var x = 3; x * 2")
   end
 
+  def test_linq_is_available_by_default
+    assert_equal 6, @script.evaluate("new[] { 3, 1, 2 }.OrderBy(i => i).Sum()")
+  end
+
+  def test_json_is_available_by_default
+    assert_equal '{"a":1}', @script.evaluate("JsonSerializer.Serialize(new { a = 1 })")
+  end
+
   def test_compile_error_raises
     error_class = defined?(WIN32OLE::RuntimeError) ? WIN32OLE::RuntimeError : WIN32OLERuntimeError
     assert_raises(error_class) { @script.evaluate("this is not C#") }

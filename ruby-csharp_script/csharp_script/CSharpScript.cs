@@ -24,7 +24,7 @@ namespace ruby.csharp_script
         [DispId(1)]
         public object RunAsync(string code)
         {
-            return Scripting.CSharpScript.RunAsync(code).GetAwaiter().GetResult().ReturnValue;
+            return Scripting.CSharpScript.RunAsync(code, ScriptDefaults.Options).GetAwaiter().GetResult().ReturnValue;
         }
 
         /// <summary>
@@ -33,7 +33,7 @@ namespace ruby.csharp_script
         [DispId(2)]
         public object EvaluateAsync(string code)
         {
-            return Scripting.CSharpScript.EvaluateAsync(code).GetAwaiter().GetResult();
+            return Scripting.CSharpScript.EvaluateAsync(code, ScriptDefaults.Options).GetAwaiter().GetResult();
         }
     }
 }

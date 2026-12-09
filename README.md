@@ -37,7 +37,16 @@ require "ruby/csharp_script"
 script = Ruby::CSharpScript::CSharpScript.new
 script.evaluate("1 + 1")              #=> 2
 script.run("var x = 3; x * 2")        #=> 6
+script.evaluate("new[] { 3, 1, 2 }.OrderBy(i => i).Sum()")  #=> 6
 ```
+
+スクリプトからは .NET 10 ランタイムの標準ライブラリ（BCL）をすべて参照できます。
+次の名前空間は `using` を書かなくても使えます。
+
+`System` / `System.Collections.Generic` / `System.IO` / `System.Linq` / `System.Net.Http` /
+`System.Text` / `System.Text.Json` / `System.Text.RegularExpressions` / `System.Threading.Tasks`
+
+それ以外の名前空間は、スクリプトの先頭に `using System.Xml.Linq;` のように書くか、完全な名前で書いてください。
 
 ## 仕組み
 
