@@ -1,0 +1,28 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "dotnet: build",
+      "type": "process",
+      "command": "dotnet",
+      "args": ["build", "${workspaceFolder}/ruby-csharp_script/ruby-csharp_script.csproj", "-c", "Release"],
+      "problemMatcher": "$msCompile",
+      "group": { "kind": "build", "isDefault": true }
+    },
+    {
+      "label": "gem: build COM server into vendor/",
+      "type": "shell",
+      "command": "bundle exec rake dotnet:publish",
+      "options": { "cwd": "${workspaceFolder}/rubygem/ruby-csharp_script" },
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "gem: test",
+      "type": "shell",
+      "command": "bundle exec rake test",
+      "options": { "cwd": "${workspaceFolder}/rubygem/ruby-csharp_script" },
+      "problemMatcher": [],
+      "group": "test"
+    }
+  ]
+}

@@ -4,7 +4,18 @@ require "rake/testtask"
 Rake::TestTask.new(:test) do |t|
   t.libs << "test"
   t.libs << "lib"
-  t.test_files = FileList['test/**/*_test.rb']
+  t.test_files = FileList["test/**/*_test.rb"]
 end
 
-task :default => :test
+namespace :dotnet do
+  csproj = File.expand_path("../../ruby-csharp_script/ruby-csharp_script.csproj", __dir__)
+  out    = File.expand_path("vendor/csharp_script", __dir__)
+
+  desc "Build the C# COM server (.NET 10) into vendor/csharp_script"
+  task :publish do
+    sh "dotnet", "publish", csproj, "-c", "Release", "-o", out
+  end
+end
+
+task build: "dotnet:publish"
+task default: :test
