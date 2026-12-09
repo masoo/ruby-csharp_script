@@ -26,7 +26,6 @@ bundle exec rake test
 ```
 
 VS Code では「Tasks: Run Task」から `gem: build COM server into vendor/` と `gem: test` を実行できます。
-推奨拡張機能は `.vscode/extensions.json` にあります（C# 拡張と Ruby LSP）。
 
 `dotnet:publish` は WSL / Linux 上でもクロスビルドできます（実行は Windows のみ）。
 
