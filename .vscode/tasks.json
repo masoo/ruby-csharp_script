@@ -13,14 +13,14 @@
       "label": "gem: build COM server into vendor/",
       "type": "shell",
       "command": "bundle exec rake dotnet:publish",
-      "options": { "cwd": "${workspaceFolder}/rubygem/ruby-csharp_script" },
+      "options": { "cwd": "${workspaceFolder}" },
       "problemMatcher": "$msCompile"
     },
     {
       "label": "gem: test",
       "type": "shell",
       "command": "bundle exec rake test",
-      "options": { "cwd": "${workspaceFolder}/rubygem/ruby-csharp_script" },
+      "options": { "cwd": "${workspaceFolder}" },
       "problemMatcher": [],
       "group": "test"
     }

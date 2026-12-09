@@ -17,10 +17,11 @@ C# 側は .NET 10 の COM サーバで、**レジストリ登録なし（Registr
 
 ## ビルド（VS Code / コマンドライン）
 
-```sh
-cd rubygem/ruby-csharp_script
+リポジトリのルートで実行します（PowerShell）。
+
+```powershell
 bundle install
-bundle exec rake dotnet:publish   # C# COM サーバを vendor/csharp_script に出力
+bundle exec rake dotnet:publish   # C# COM サーバを rubygem/ruby-csharp_script/vendor/csharp_script に出力
 bundle exec rake test
 ```
 
