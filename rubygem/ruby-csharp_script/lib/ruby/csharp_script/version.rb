@@ -1,5 +1,5 @@
 module Ruby
-  module CsharpScript
-    VERSION = "0.1.0"
+  module CSharpScript
+    VERSION = "0.2.0"
   end
 end
