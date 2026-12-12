@@ -21,7 +21,7 @@ Gem::Specification.new do |spec|
   spec.post_install_message = "ruby-csharp_script requires the .NET 10 runtime: " \
                               "https://dotnet.microsoft.com/download/dotnet/10.0"
 
-  spec.files = Dir["lib/**/*.rb", "vendor/csharp_script/**/*", "LICENSE.txt", "README.md"]
+  spec.files = Dir["lib/**/*.rb", "vendor/csharp_script/**/*", "LICENSE.txt", "README.md", "CODE_OF_CONDUCT.md"]
                  .reject { |f| File.directory?(f) || f.end_with?(".pdb") }
   spec.require_paths = ["lib"]
 
