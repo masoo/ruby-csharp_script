@@ -1,0 +1,32 @@
+PATH
+  remote: rubygem/ruby-csharp_script
+  specs:
+    ruby-csharp_script (0.2.0)
+      win32ole
+    ruby-csharp_script (0.2.0-x64-mingw-ucrt)
+      win32ole (~> 1.9)
+
+GEM
+  remote: https://rubygems.org/
+  specs:
+    minitest (5.27.0)
+    rake (13.4.2)
+    win32ole (1.9.3)
+
+PLATFORMS
+  x64-mingw-ucrt
+
+DEPENDENCIES
+  minitest (~> 5.0)
+  rake (~> 13.0)
+  ruby-csharp_script!
+
+CHECKSUMS
+  minitest (5.27.0) sha256=2d3b17f8a36fe7801c1adcffdbc38233b938eb0b4966e97a6739055a45fa77d5
+  rake (13.4.2) sha256=cb825b2bd5f1f8e91ca37bddb4b9aaf345551b4731da62949be002fa89283701
+  ruby-csharp_script (0.2.0)
+  ruby-csharp_script (0.2.0-x64-mingw-ucrt)
+  win32ole (1.9.3) sha256=01f43dc5dc13806e6e58204f538b4a28f3d85968ea89074abc9a3cd118e94d96
+
+BUNDLED WITH
+  4.0.20
